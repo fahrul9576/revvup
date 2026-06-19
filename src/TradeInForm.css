@@ -1,0 +1,153 @@
+/* Container utama form trade-in */
+.tradein-container {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Judul form */
+.tradein-title {
+  margin-bottom: 25px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Grup input */
+.tradein-group {
+  margin-bottom: 25px;
+  display: flex;
+  flex-direction: column;
+}
+
+.tradein-group label {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* Input, textarea, dan select */
+.tradein-group :is(input[type="number"], input[type="text"], select, textarea) {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  box-sizing: border-box;
+  outline: none;
+  color: #222;
+  background-color: #fff;
+}
+
+.tradein-group textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* Grup upload file */
+.tradein-group.upload-file {
+  flex-direction: row;
+  align-items: center;
+  gap: 15px;
+}
+
+.tradein-group.upload-file label {
+  margin-bottom: 0;
+  white-space: nowrap;
+}
+
+.tradein-group input[type="file"] {
+  padding: 8px;
+}
+
+.tradein-file-name {
+  font-size: 14px;
+  color: #666;
+  margin-top: 6px;
+}
+
+/* Rentang harga */
+.tradein-price-range {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tradein-price-range select {
+  flex: 1;
+}
+
+/* Tombol review */
+.tradein-review-button {
+  padding: 12px 24px;
+  background-color: #000;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.tradein-review-button:hover {
+  background-color: #0056b3;
+}
+
+/* Pratinjau */
+.tradein-preview-container {
+  background-color: #f5f5f5;
+  padding: 25px;
+  border-radius: 12px;
+  font-size: 16px;
+}
+
+.tradein-preview-container p {
+  margin-bottom: 10px;
+}
+
+/* Gambar pratinjau â€“ dibatasi agar tidak terlalu besar */
+.preview-image,
+.tradein-preview-image {
+  width: 100%;          /* responsif pada container */
+  max-width: 300px;     /* batasi lebar maksimal */
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  margin-top: 10px;
+}
+
+.tradein-preview-container button {
+  padding: 10px 20px;
+  background-color: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-top: 20px;
+}
+
+.tradein-preview-container button:hover {
+  background-color: #5a6268;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .tradein-container {
+    padding: 20px;
+  }
+
+  .tradein-group.upload-file {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .tradein-price-range {
+    flex-direction: column;
+  }
+
+  .preview-image,
+  .tradein-preview-image {
+    max-width: 100%; /* di mobile, biarkan penuh container namun tetap responsif */
+  }
+}

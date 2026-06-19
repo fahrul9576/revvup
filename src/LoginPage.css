@@ -1,0 +1,78 @@
+.login-form {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 40px;
+    width: 420px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+
+.login-form h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.login-form h1 span {
+    font-weight: lighter;
+}
+
+.login-form p {
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.input-group input {
+    width: 95%;
+    padding: 12px;  /* Sesuaikan padding untuk input */
+    border: none;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    font-size: 14px;
+}
+
+.input-group input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.password-group {
+    position: relative;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+/* Perbaikan di sini: hanya button di dalam .login-form yang akan terpengaruh */
+.login-form button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 30px;
+    background: black;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.register-link {
+    margin-top: 20px;
+    font-size: 12px;
+}
+
+.register-link a {
+    color: lightblue;
+    text-decoration: none;
+}

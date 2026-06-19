@@ -1,0 +1,117 @@
+/* ---------------- Container utama ---------------- */
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+h1,
+h2 {
+  margin-bottom: 1rem;
+}
+
+/* ---------------- Kartu umum mobil ---------------- */
+.car-card {
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 1rem;
+  border-radius: 8px;
+  transition: box-shadow 0.3s ease;
+}
+
+.car-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* ---------------- Versi kartu hasil tradeâ€‘in ---------------- */
+.tradein-card {
+  margin-bottom: 2rem; /* beri jarak dari rekomendasi */
+}
+
+/* Gambar hasil tradeâ€‘in â€” lebih kecil agar tidak mendominasi */
+.tradein-image {
+  width: 100%;
+  max-width: 300px; /* ubah sesuai kebutuhan */
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+/* ---------------- Gambar di kartu rekomendasi ---------------- */
+.recommended-cars .car-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+/* Container rekomendasi */
+.recommended-cars {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* Kartu rekomendasi khusus ukuran */
+.recommended-cars .car-card {
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Judul & paragraf di kartu */
+.car-card h3 {
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+  color: #2980b9;
+}
+
+.car-card p {
+  font-size: 0.9rem;
+  line-height: 1.4;
+  color: #555;
+}
+
+/* Harga coret & harga baru */
+.price-strike {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.price-new {
+  color: #e74c3c;
+  font-weight: bold;
+}
+
+/* Tombol */
+button {
+  background-color: #2980b9;
+  color: #fff;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #1c5980;
+}
+
+/* ---------------- Responsif ---------------- */
+@media (max-width: 600px) {
+  .recommended-cars {
+    flex-direction: column;
+  }
+
+  .recommended-cars .car-card {
+    width: 100%;
+  }
+}
