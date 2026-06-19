@@ -64,8 +64,12 @@
   cursor: pointer;
 }
 
-.login-text a {
+.login-text .auth-link-button {
+  padding: 0;
+  border: none;
+  background: transparent;
   color: #ddd;
   cursor: pointer;
+  font-size: inherit;
   text-decoration: underline;
 }

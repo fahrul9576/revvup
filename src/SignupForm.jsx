@@ -147,15 +147,13 @@ export default function SignupForm({ onSwitchToLogin }) {
         {/* LINK LOGIN */}
         <p className="login-text">
           Already have an account?{" "}
-          <a
-            href="#"
-            onClick={(e) => {
-              e.preventDefault();
-              onSwitchToLogin();
-            }}
+          <button
+            type="button"
+            className="auth-link-button"
+            onClick={onSwitchToLogin}
           >
             Login
-          </a>
+          </button>
         </p>
       </div>
     </div>

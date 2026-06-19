@@ -131,15 +131,13 @@ const LoginPage = ({ onSwitchToSignup, onLoginSuccess }) => {
         {/* LINK REGISTER */}
         <p className="register-link">
           Don't have an account?{" "}
-          <a
-            href="#"
-            onClick={(e) => {
-              e.preventDefault();
-              onSwitchToSignup();
-            }}
+          <button
+            type="button"
+            className="auth-link-button"
+            onClick={onSwitchToSignup}
           >
             Create Account
-          </a>
+          </button>
         </p>
       </div>
     </div>
